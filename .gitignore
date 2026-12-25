@@ -1,0 +1,21 @@
+# 构建产物
+build/
+build_asan/
+bin/
+obj/
+.vs/
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.lastbuildstate
+*.idb
+*.exe
+__pycache__/
+*.pyc
+
+# 自测 / 预览输出
+snapshots/
+snapshots2/
+docs/_pdfprev/

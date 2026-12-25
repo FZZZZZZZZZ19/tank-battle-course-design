@@ -1,0 +1,16 @@
+// app.rc - 资源脚本：程序图标 + 全部贴图（以 RCDATA 形式内嵌进 exe）
+#include <winres.h>
+#include "src/resource.h"
+
+IDI_APP_ICON               ICON   "res/app.ico"
+
+IDR_IMG_GROUND             RCDATA "res/ground.png"
+IDR_IMG_MENU_BACKGROUND    RCDATA "res/menu_background.png"
+IDR_IMG_TANK_PLAYER1       RCDATA "res/tank_player1.png"
+IDR_IMG_TANK_PLAYER2       RCDATA "res/tank_player2.png"
+IDR_IMG_TANK_BOT           RCDATA "res/tank_bot.png"
+IDR_IMG_BULLET             RCDATA "res/bullet.png"
+IDR_IMG_EXPLOSION          RCDATA "res/explosion.png"
+IDR_IMG_WALL_STEEL         RCDATA "res/wall_steel.png"
+IDR_IMG_WALL_BRICK         RCDATA "res/wall_brick.png"
+IDR_IMG_WALL_BRICK_CRACKED RCDATA "res/wall_brick_cracked.png"
